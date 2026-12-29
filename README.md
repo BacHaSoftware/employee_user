@@ -44,9 +44,9 @@
 
 <div align="left">
   <a href="https://github.com/BacHaSoftware/employee_user">
-    <img src="/bhs_employee_user/static/description/imgs/screen/employee.png" alt="Setting">
+    <img src="/bhs_employee_user/static/description/imgs/screen/crop_1.png" alt="Setting">
   </a>
-<div align="center">Employee transfer</div>
+<div align="center">User created automatically for a new employee</div>
 </div>
 
 #### Key Features:
